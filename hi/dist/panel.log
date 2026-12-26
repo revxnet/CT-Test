@@ -1,0 +1,42 @@
+[00:37:46] start mode=0 elevated=0 dir=C:\Users\Adity\Desktop\hi\dist
+[00:37:48] handed off to elevated copy
+[00:37:48] start mode=0 elevated=1 dir=C:\Users\Adity\Desktop\hi\dist
+[00:37:48] window created
+[00:38:18] start mode=0 elevated=0 dir=C:\Users\Adity\Desktop\hi\dist
+[00:38:20] handed off to elevated copy
+[00:38:20] start mode=0 elevated=1 dir=C:\Users\Adity\Desktop\hi\dist
+[00:38:20] window created
+[00:39:12] attached
+[00:39:19] detached
+[00:39:19] attached
+[00:39:30] window created
+[00:39:54] start mode=0 elevated=0 dir=C:\Users\Adity\Desktop\hi\dist
+[00:39:56] elevation declined, continuing unelevated
+[00:39:56] window created
+[00:40:01] start mode=0 elevated=0 dir=C:\Users\Adity\Desktop\hi\dist
+[00:40:03] handed off to elevated copy
+[00:40:03] start mode=0 elevated=1 dir=C:\Users\Adity\Desktop\hi\dist
+[00:40:03] window created
+[00:40:16] attached
+[00:40:16] detached
+[00:40:17] attached
+[00:40:18] detached
+[00:40:19] attached
+[00:40:28] detached
+[00:40:28] attached
+[00:40:28] detached
+[00:40:34] start mode=0 elevated=0 dir=C:\Users\Adity\Desktop\hi\dist
+[00:40:36] handed off to elevated copy
+[00:40:36] start mode=0 elevated=1 dir=C:\Users\Adity\Desktop\hi\dist
+[00:40:36] another instance is running, exiting
+[00:40:44] window created
+[00:42:24] attached
+[00:42:37] window created
+[13:36:43] start mode=0 elevated=0 dir=C:\Users\Adity\Desktop\hi\dist
+[13:36:45] handed off to elevated copy
+[13:36:45] start mode=0 elevated=1 dir=C:\Users\Adity\Desktop\hi\dist
+[13:36:45] window created
+[13:38:08] attached
+[13:38:08] detached
+[13:38:09] attached
+[13:38:40] window created
